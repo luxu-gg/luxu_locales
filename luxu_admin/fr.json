@@ -1730,5 +1730,13 @@
   "teleport_unsaved": "Modifications non enregistrées",
   "apply": "Appliquer",
   "staff_off_duty": "Staff hors service",
-  "staff_went_off_duty": "{name} a quitté son service"
+  "staff_went_off_duty": "{name} a quitté son service",
+  "esp": "ESP joueurs",
+  "npc_esp": "ESP PNJ",
+  "perm_self_esp": "ESP (voir les joueurs et les PNJ à travers les murs)",
+  "log_action_enabled_esp": "a activé l'ESP joueurs",
+  "log_action_disabled_esp": "a désactivé l'ESP joueurs",
+  "log_action_enabled_npc_esp": "a activé l'ESP PNJ",
+  "log_action_disabled_npc_esp": "a désactivé l'ESP PNJ",
+  "log_action_updated_character_name": "a renommé le personnage en {name}"
 }

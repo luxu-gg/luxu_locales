@@ -1730,5 +1730,13 @@
   "teleport_unsaved": "Nem mentett módosítások",
   "apply": "Alkalmaz",
   "staff_off_duty": "Staff szolgálaton kívül",
-  "staff_went_off_duty": "{name} kilépett a szolgálatból"
+  "staff_went_off_duty": "{name} kilépett a szolgálatból",
+  "esp": "Játékos ESP",
+  "npc_esp": "NPC ESP",
+  "perm_self_esp": "ESP (játékosok és NPC-k látása falakon át)",
+  "log_action_enabled_esp": "bekapcsolta a játékos ESP-t",
+  "log_action_disabled_esp": "kikapcsolta a játékos ESP-t",
+  "log_action_enabled_npc_esp": "bekapcsolta az NPC ESP-t",
+  "log_action_disabled_npc_esp": "kikapcsolta az NPC ESP-t",
+  "log_action_updated_character_name": "átnevezte a karaktert erre: {name}"
 }

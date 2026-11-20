@@ -1730,5 +1730,13 @@
   "teleport_unsaved": "未保存的更改",
   "apply": "应用",
   "staff_off_duty": "员工下班",
-  "staff_went_off_duty": "{name} 已下班"
+  "staff_went_off_duty": "{name} 已下班",
+  "esp": "玩家透视",
+  "npc_esp": "NPC 透视",
+  "perm_self_esp": "透视（隔墙查看玩家和 NPC）",
+  "log_action_enabled_esp": "启用了玩家透视",
+  "log_action_disabled_esp": "禁用了玩家透视",
+  "log_action_enabled_npc_esp": "启用了 NPC 透视",
+  "log_action_disabled_npc_esp": "禁用了 NPC 透视",
+  "log_action_updated_character_name": "将角色重命名为 {name}"
 }

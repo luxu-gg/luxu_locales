@@ -1730,5 +1730,13 @@
   "teleport_unsaved": "Cambios sin guardar",
   "apply": "Aplicar",
   "staff_off_duty": "Personal fuera de servicio",
-  "staff_went_off_duty": "{name} salió de servicio"
+  "staff_went_off_duty": "{name} salió de servicio",
+  "esp": "ESP de jugadores",
+  "npc_esp": "ESP de NPC",
+  "perm_self_esp": "ESP (ver jugadores y NPC a través de las paredes)",
+  "log_action_enabled_esp": "activó el ESP de jugadores",
+  "log_action_disabled_esp": "desactivó el ESP de jugadores",
+  "log_action_enabled_npc_esp": "activó el ESP de NPC",
+  "log_action_disabled_npc_esp": "desactivó el ESP de NPC",
+  "log_action_updated_character_name": "renombró el personaje a {name}"
 }

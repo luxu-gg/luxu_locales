@@ -1730,5 +1730,13 @@
   "teleport_unsaved": "Ikke-gemte ændringer",
   "apply": "Anvend",
   "staff_off_duty": "Medarbejder gået af vagt",
-  "staff_went_off_duty": "{name} gik af vagt"
+  "staff_went_off_duty": "{name} gik af vagt",
+  "esp": "Spiller-ESP",
+  "npc_esp": "NPC-ESP",
+  "perm_self_esp": "ESP (se spillere og NPC'er gennem vægge)",
+  "log_action_enabled_esp": "aktiverede spiller-ESP",
+  "log_action_disabled_esp": "deaktiverede spiller-ESP",
+  "log_action_enabled_npc_esp": "aktiverede NPC-ESP",
+  "log_action_disabled_npc_esp": "deaktiverede NPC-ESP",
+  "log_action_updated_character_name": "omdøbte karakteren til {name}"
 }

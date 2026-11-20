@@ -1730,5 +1730,13 @@
   "teleport_unsaved": "Unsaved changes",
   "apply": "Apply",
   "staff_off_duty": "Staff off duty",
-  "staff_went_off_duty": "{name} went off duty"
+  "staff_went_off_duty": "{name} went off duty",
+  "esp": "Player ESP",
+  "npc_esp": "NPC ESP",
+  "perm_self_esp": "ESP (see players and NPCs through walls)",
+  "log_action_enabled_esp": "enabled player ESP",
+  "log_action_disabled_esp": "disabled player ESP",
+  "log_action_enabled_npc_esp": "enabled NPC ESP",
+  "log_action_disabled_npc_esp": "disabled NPC ESP",
+  "log_action_updated_character_name": "renamed character to {name}"
 }
