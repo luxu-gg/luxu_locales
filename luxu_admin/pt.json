@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "desativou o ESP de jogadores",
   "log_action_enabled_npc_esp": "ativou o ESP de NPCs",
   "log_action_disabled_npc_esp": "desativou o ESP de NPCs",
-  "log_action_updated_character_name": "renomeou a personagem para {name}"
+  "log_action_updated_character_name": "renomeou a personagem para {name}",
+  "noclip_style": "Estilo de Noclip",
+  "noclip_style_description": "Personaliza como o teu personagem aparece localmente durante o noclip.",
+  "noclip_style_default": "Padrão",
+  "noclip_style_default_description": "Fantasma · Estático",
+  "noclip_style_walking": "A andar",
+  "noclip_style_walking_description": "Fantasma · Andar para a frente",
+  "noclip_style_invisible": "Invisível",
+  "noclip_style_invisible_description": "Oculto localmente",
+  "noclip_style_solid": "Sólido",
+  "noclip_style_solid_description": "Opacidade total · Estático",
+  "noclip_style_custom": "Personalizado",
+  "noclip_local_ped_opacity": "Opacidade Local do Ped",
+  "noclip_walk_forward": "Andar para a frente",
+  "noclip_walk_forward_description": "Anima o ped a andar para a frente ao mover-se em vez de ficar estático."
 }

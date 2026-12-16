@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "disabled player ESP",
   "log_action_enabled_npc_esp": "enabled NPC ESP",
   "log_action_disabled_npc_esp": "disabled NPC ESP",
-  "log_action_updated_character_name": "renamed character to {name}"
+  "log_action_updated_character_name": "renamed character to {name}",
+  "noclip_style": "Noclip Style",
+  "noclip_style_description": "Customize how your character appears locally while in noclip.",
+  "noclip_style_default": "Default",
+  "noclip_style_default_description": "Ghost · Static",
+  "noclip_style_walking": "Walking",
+  "noclip_style_walking_description": "Ghost · Walk forward",
+  "noclip_style_invisible": "Invisible",
+  "noclip_style_invisible_description": "Hidden locally",
+  "noclip_style_solid": "Solid",
+  "noclip_style_solid_description": "Full opacity · Static",
+  "noclip_style_custom": "Custom",
+  "noclip_local_ped_opacity": "Local Ped Opacity",
+  "noclip_walk_forward": "Walk Forward",
+  "noclip_walk_forward_description": "Animate your ped walking forward while moving instead of staying static."
 }

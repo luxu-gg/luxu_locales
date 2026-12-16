@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "kikapcsolta a játékos ESP-t",
   "log_action_enabled_npc_esp": "bekapcsolta az NPC ESP-t",
   "log_action_disabled_npc_esp": "kikapcsolta az NPC ESP-t",
-  "log_action_updated_character_name": "átnevezte a karaktert erre: {name}"
+  "log_action_updated_character_name": "átnevezte a karaktert erre: {name}",
+  "noclip_style": "Noclip stílus",
+  "noclip_style_description": "Szabd testre, hogyan jelenjen meg a karaktered helyileg noclip közben.",
+  "noclip_style_default": "Alapértelmezett",
+  "noclip_style_default_description": "Szellem · Statikus",
+  "noclip_style_walking": "Sétáló",
+  "noclip_style_walking_description": "Szellem · Előre séta",
+  "noclip_style_invisible": "Láthatatlan",
+  "noclip_style_invisible_description": "Helyileg elrejtve",
+  "noclip_style_solid": "Tömör",
+  "noclip_style_solid_description": "Teljes láthatóság · Statikus",
+  "noclip_style_custom": "Egyéni",
+  "noclip_local_ped_opacity": "Helyi ped átlátszóság",
+  "noclip_walk_forward": "Előre séta",
+  "noclip_walk_forward_description": "Mozgás közben előre sétáló animációt játszik le a pednek a statikus állapot helyett."
 }

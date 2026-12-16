@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "hat Spieler-ESP deaktiviert",
   "log_action_enabled_npc_esp": "hat NPC-ESP aktiviert",
   "log_action_disabled_npc_esp": "hat NPC-ESP deaktiviert",
-  "log_action_updated_character_name": "hat den Charakter in {name} umbenannt"
+  "log_action_updated_character_name": "hat den Charakter in {name} umbenannt",
+  "noclip_style": "Noclip-Stil",
+  "noclip_style_description": "Passe an, wie dein Charakter lokal im Noclip angezeigt wird.",
+  "noclip_style_default": "Standard",
+  "noclip_style_default_description": "Geist · Statisch",
+  "noclip_style_walking": "Gehend",
+  "noclip_style_walking_description": "Geist · Vorwärts gehen",
+  "noclip_style_invisible": "Unsichtbar",
+  "noclip_style_invisible_description": "Lokal ausgeblendet",
+  "noclip_style_solid": "Deckend",
+  "noclip_style_solid_description": "Volle Deckkraft · Statisch",
+  "noclip_style_custom": "Benutzerdefiniert",
+  "noclip_local_ped_opacity": "Lokale Ped-Deckkraft",
+  "noclip_walk_forward": "Vorwärts gehen",
+  "noclip_walk_forward_description": "Animiere deinen Ped beim Bewegen mit einer Gehbewegung statt statisch zu bleiben."
 }

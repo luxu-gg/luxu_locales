@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "禁用了玩家透视",
   "log_action_enabled_npc_esp": "启用了 NPC 透视",
   "log_action_disabled_npc_esp": "禁用了 NPC 透视",
-  "log_action_updated_character_name": "将角色重命名为 {name}"
+  "log_action_updated_character_name": "将角色重命名为 {name}",
+  "noclip_style": "无碰撞样式",
+  "noclip_style_description": "自定义无碰撞模式下角色在本地的显示方式。",
+  "noclip_style_default": "默认",
+  "noclip_style_default_description": "幽灵 · 静止",
+  "noclip_style_walking": "行走",
+  "noclip_style_walking_description": "幽灵 · 向前行走",
+  "noclip_style_invisible": "隐身",
+  "noclip_style_invisible_description": "本地隐藏",
+  "noclip_style_solid": "实体",
+  "noclip_style_solid_description": "完全不透明 · 静止",
+  "noclip_style_custom": "自定义",
+  "noclip_local_ped_opacity": "本地 Ped 不透明度",
+  "noclip_walk_forward": "向前行走",
+  "noclip_walk_forward_description": "移动时播放 Ped 向前行走的动画，而不是保持静止。"
 }

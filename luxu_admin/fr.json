@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "a désactivé l'ESP joueurs",
   "log_action_enabled_npc_esp": "a activé l'ESP PNJ",
   "log_action_disabled_npc_esp": "a désactivé l'ESP PNJ",
-  "log_action_updated_character_name": "a renommé le personnage en {name}"
+  "log_action_updated_character_name": "a renommé le personnage en {name}",
+  "noclip_style": "Style de noclip",
+  "noclip_style_description": "Personnalisez l'apparence locale de votre personnage en noclip.",
+  "noclip_style_default": "Par défaut",
+  "noclip_style_default_description": "Fantôme · Statique",
+  "noclip_style_walking": "Marche",
+  "noclip_style_walking_description": "Fantôme · Marcher en avant",
+  "noclip_style_invisible": "Invisible",
+  "noclip_style_invisible_description": "Masqué localement",
+  "noclip_style_solid": "Opaque",
+  "noclip_style_solid_description": "Opacité totale · Statique",
+  "noclip_style_custom": "Personnalisé",
+  "noclip_local_ped_opacity": "Opacité locale du ped",
+  "noclip_walk_forward": "Marcher en avant",
+  "noclip_walk_forward_description": "Anime votre ped en train de marcher lors des déplacements au lieu de rester statique."
 }

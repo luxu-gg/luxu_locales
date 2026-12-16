@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "プレイヤーESPを無効にしました",
   "log_action_enabled_npc_esp": "NPC ESPを有効にしました",
   "log_action_disabled_npc_esp": "NPC ESPを無効にしました",
-  "log_action_updated_character_name": "キャラクター名を{name}に変更しました"
+  "log_action_updated_character_name": "キャラクター名を{name}に変更しました",
+  "noclip_style": "ノークリップスタイル",
+  "noclip_style_description": "ノークリップ中に自分のキャラクターがローカルでどう表示されるかをカスタマイズします。",
+  "noclip_style_default": "デフォルト",
+  "noclip_style_default_description": "ゴースト · 静止",
+  "noclip_style_walking": "歩行",
+  "noclip_style_walking_description": "ゴースト · 前進歩行",
+  "noclip_style_invisible": "非表示",
+  "noclip_style_invisible_description": "ローカルで非表示",
+  "noclip_style_solid": "不透明",
+  "noclip_style_solid_description": "完全不透明 · 静止",
+  "noclip_style_custom": "カスタム",
+  "noclip_local_ped_opacity": "ローカルペッド不透明度",
+  "noclip_walk_forward": "前進歩行",
+  "noclip_walk_forward_description": "移動中に静止する代わりにペッドが前進歩行するアニメーションを再生します。"
 }

@@ -1738,5 +1738,19 @@
   "log_action_disabled_esp": "deaktiverede spiller-ESP",
   "log_action_enabled_npc_esp": "aktiverede NPC-ESP",
   "log_action_disabled_npc_esp": "deaktiverede NPC-ESP",
-  "log_action_updated_character_name": "omdøbte karakteren til {name}"
+  "log_action_updated_character_name": "omdøbte karakteren til {name}",
+  "noclip_style": "Noclip-stil",
+  "noclip_style_description": "Tilpas hvordan din karakter vises lokalt under noclip.",
+  "noclip_style_default": "Standard",
+  "noclip_style_default_description": "Spøgelse · Statisk",
+  "noclip_style_walking": "Gående",
+  "noclip_style_walking_description": "Spøgelse · Gå fremad",
+  "noclip_style_invisible": "Usynlig",
+  "noclip_style_invisible_description": "Skjult lokalt",
+  "noclip_style_solid": "Solid",
+  "noclip_style_solid_description": "Fuld uigennemsigtighed · Statisk",
+  "noclip_style_custom": "Brugerdefineret",
+  "noclip_local_ped_opacity": "Lokal ped-uigennemsigtighed",
+  "noclip_walk_forward": "Gå fremad",
+  "noclip_walk_forward_description": "Animer din ped til at gå fremad under bevægelse i stedet for at forblive statisk."
 }
